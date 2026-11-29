@@ -1,43 +1,15 @@
 /**
  * GAJENDRA CHARY PORTFOLIO - MAIN INTERACTIVE SCRIPT
+ * Locked Dark Theme Architecture
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-  // 1. Theme Management (Dark / Light)
-  const themeToggle = document.getElementById('theme-toggle');
-  const sunIcon = document.querySelector('.sun-icon');
-  const moonIcon = document.querySelector('.moon-icon');
-
-  function getPreferredTheme() {
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme) {
-      return savedTheme;
-    }
-    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-  }
-
-  function applyTheme(theme) {
-    document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('theme', theme);
-    if (theme === 'light') {
-      if (sunIcon) sunIcon.classList.remove('hidden');
-      if (moonIcon) moonIcon.classList.add('hidden');
-    } else {
-      if (sunIcon) sunIcon.classList.add('hidden');
-      if (moonIcon) moonIcon.classList.remove('hidden');
-    }
-  }
-
-  // Initialize theme
-  applyTheme(getPreferredTheme());
-
-  if (themeToggle) {
-    themeToggle.addEventListener('click', () => {
-      const current = document.documentElement.getAttribute('data-theme');
-      const nextTheme = current === 'light' ? 'dark' : 'light';
-      applyTheme(nextTheme);
-    });
-  }
+  // 1. Permanent Dark Theme Initialization
+  document.documentElement.setAttribute('data-theme', 'dark');
+  document.documentElement.classList.add('dark');
+  try {
+    localStorage.setItem('theme', 'dark');
+  } catch (e) {}
 
   // 2. Mobile Menu Drawer Toggle
   const mobileMenuBtn = document.getElementById('mobile-menu-btn');
@@ -160,11 +132,10 @@ window.handleContactSubmit = function() {
   const subject = document.getElementById('subject').value;
   const message = document.getElementById('message').value;
   const statusEl = document.getElementById('contact-status');
-  const submitBtn = document.getElementById('contact-submit-btn');
 
   if (!statusEl) return;
 
-  statusEl.className = 'text-sm p-3 rounded-xl text-center font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/30';
+  statusEl.className = 'text-sm p-4 rounded-xl text-center font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/30';
   statusEl.innerHTML = `Thank you, ${name}! Your message has been prepared. Opening your mail client...`;
   statusEl.classList.remove('hidden');
 
