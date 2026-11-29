@@ -2,6 +2,10 @@ baseURL = 'https://gajendrachary.github.io/'
 languageCode = 'en-us'
 title = 'Gajendra Chary | Full Stack Developer & Cloud Engineer'
 
+# Ensure relative URLs work in all environments (localhost, subpaths, file://, and GitHub Pages)
+relativeURLs = true
+canonifyURLs = false
+
 [params]
   author = 'Gajendra Chary'
   role = 'Full Stack Software Engineer & Cloud Solutions Architect'
@@ -9,8 +13,8 @@ title = 'Gajendra Chary | Full Stack Developer & Cloud Engineer'
   email = 'gajendrachary@example.com'
   availability = 'Available for full-time roles & freelance opportunities'
   bio = 'I build high-performance, scalable web applications, distributed systems, and modern cloud architectures. Passionate about clean code, developer experience, and elegant user interfaces.'
-  resume_url = '/resume.pdf'
-  avatar = '/images/avatar.svg'
+  resume_url = 'resume.pdf'
+  avatar = 'images/avatar.svg'
   
   # Social Links
   github = 'https://github.com/gajendrachary'

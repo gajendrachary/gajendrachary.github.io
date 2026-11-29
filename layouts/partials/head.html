@@ -8,10 +8,41 @@
 <!-- Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<!-- Feather / Lucide Icons via CDN for lightweight SVG icon injection or inline SVGs -->
+<!-- Tailwind CSS Play CDN (instant full JIT support for all utility classes) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: ['class', '[data-theme="dark"]'],
+    theme: {
+      extend: {
+        colors: {
+          base: 'var(--bg-base)',
+          surface: 'var(--bg-surface)',
+          'surface-hover': 'var(--bg-surface-hover)',
+          'surface-subtle': 'var(--bg-surface-subtle)',
+          border: 'var(--border-color)',
+          accent: {
+            DEFAULT: 'var(--accent)',
+            light: 'var(--accent-light)',
+            dark: 'var(--accent-dark)',
+          },
+          main: 'var(--text-main)',
+          secondary: 'var(--text-secondary)',
+          muted: 'var(--text-muted)',
+        },
+        fontFamily: {
+          sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          mono: ['"JetBrains Mono"', 'monospace'],
+        }
+      }
+    }
+  }
+</script>
+
+<!-- Feather / Lucide Icons via CDN -->
 <script src="https://unpkg.com/lucide@latest"></script>
 
-<!-- Stylesheet -->
+<!-- Core Design System & Custom Themes Stylesheet -->
 <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
