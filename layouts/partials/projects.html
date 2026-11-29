@@ -1,15 +1,15 @@
 <section id="projects" class="py-20 border-t border-border/60 relative">
-  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="container-custom">
     
     <!-- Section Header -->
-    <div class="section-header mb-10 text-center max-w-2xl mx-auto">
+    <div class="section-header max-w-2xl mx-auto">
       <span class="section-tag">03 // Featured Work</span>
-      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Projects & Inventions</h2>
-      <p class="text-muted mt-3 text-sm sm:text-base">A selection of recent applications, systems, and open-source contributions I've created.</p>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 tracking-tight">Projects & Inventions</h2>
+      <p class="text-muted mt-3 text-base sm:text-lg">A selection of recent applications, systems, and open-source contributions I've created.</p>
     </div>
 
     <!-- Category Filters -->
-    <div class="flex flex-wrap items-center justify-center gap-2 mb-12">
+    <div class="flex flex-wrap items-center justify-center gap-3 mb-14">
       <button class="project-filter-btn active" data-filter="all">All Projects</button>
       <button class="project-filter-btn" data-filter="fullstack">Full Stack</button>
       <button class="project-filter-btn" data-filter="cloud">Cloud & DevOps</button>
@@ -18,24 +18,24 @@
     </div>
 
     <!-- Projects Grid -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="projects-container">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-container">
       {{ range where .Site.RegularPages "Section" "projects" }}
-      <div class="project-card group rounded-2xl bg-surface border border-border hover:border-accent/50 p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1" data-category="{{ .Params.category | default "fullstack" }}">
+      <div class="project-card group" data-category="{{ .Params.category | default "fullstack" }}">
         
         <div>
-          <!-- Top row: Category tag & Links -->
-          <div class="flex items-center justify-between mb-4">
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] font-mono font-medium bg-accent/10 text-accent border border-accent/20 uppercase tracking-wider">
+          <!-- Top row: Category tag & Action Links -->
+          <div class="flex items-center justify-between mb-5">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-mono font-semibold bg-accent/10 text-accent border border-accent/25 uppercase tracking-wider">
               {{ .Params.category | default "Full Stack" }}
             </span>
             <div class="flex items-center gap-2">
               {{ with .Params.repo_url }}
-              <a href="{{ . }}" target="_blank" rel="noopener" aria-label="GitHub Repository" class="p-2 rounded-lg bg-surface-subtle hover:bg-surface-hover text-muted hover:text-white transition-colors">
+              <a href="{{ . }}" target="_blank" rel="noopener" aria-label="GitHub Repository" class="p-2.5 rounded-xl bg-surface-subtle hover:bg-surface-hover text-muted hover:text-white transition-colors border border-border">
                 <i data-lucide="github" class="w-4 h-4"></i>
               </a>
               {{ end }}
               {{ with .Params.live_url }}
-              <a href="{{ . }}" target="_blank" rel="noopener" aria-label="Live Demo" class="p-2 rounded-lg bg-surface-subtle hover:bg-surface-hover text-muted hover:text-accent transition-colors">
+              <a href="{{ . }}" target="_blank" rel="noopener" aria-label="Live Demo" class="p-2.5 rounded-xl bg-surface-subtle hover:bg-surface-hover text-muted hover:text-accent transition-colors border border-border">
                 <i data-lucide="external-link" class="w-4 h-4"></i>
               </a>
               {{ end }}
@@ -43,21 +43,21 @@
           </div>
 
           <!-- Project Title -->
-          <h3 class="text-xl font-bold text-white group-hover:text-accent transition-colors mb-2.5">
+          <h3 class="text-xl font-bold text-white group-hover:text-accent transition-colors mb-3">
             {{ .Title }}
           </h3>
 
           <!-- Project Description -->
-          <p class="text-sm text-muted leading-relaxed mb-4">
+          <p class="text-sm text-muted leading-relaxed mb-5">
             {{ .Params.summary | default .Summary }}
           </p>
 
           <!-- Key highlights bullet points if available -->
           {{ if .Params.highlights }}
-          <ul class="text-xs text-secondary/80 space-y-1.5 mb-5 font-mono">
+          <ul class="text-xs sm:text-sm text-secondary/90 space-y-2 mb-6 font-mono">
             {{ range .Params.highlights }}
-            <li class="flex items-start gap-2">
-              <span class="text-accent">&bull;</span>
+            <li class="flex items-start gap-2.5">
+              <span class="text-accent shrink-0 font-bold">&bull;</span>
               <span>{{ . }}</span>
             </li>
             {{ end }}
@@ -67,9 +67,9 @@
 
         <div>
           <!-- Tech Stack Badges -->
-          <div class="flex flex-wrap gap-1.5 pt-4 border-t border-border/50">
+          <div class="flex flex-wrap gap-2 pt-5 border-t border-border/50">
             {{ range .Params.tags }}
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-surface-subtle text-muted border border-border/40">
+            <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-surface-subtle text-muted border border-border/50">
               #{{ . }}
             </span>
             {{ end }}
@@ -81,17 +81,17 @@
     </div>
 
     <!-- Extra CTA for Github -->
-    <div class="mt-14 text-center">
-      <div class="inline-flex flex-col sm:flex-row items-center gap-4 p-4 rounded-2xl bg-surface/80 border border-border max-w-lg mx-auto">
-        <div class="w-10 h-10 rounded-xl bg-accent/10 border border-accent/20 text-accent flex items-center justify-center shrink-0">
-          <i data-lucide="git-pull-request" class="w-5 h-5"></i>
+    <div class="mt-16 text-center">
+      <div class="inline-flex flex-col sm:flex-row items-center gap-5 p-6 rounded-2xl bg-surface border border-border max-w-xl mx-auto shadow-sm">
+        <div class="w-12 h-12 rounded-2xl bg-accent/10 border border-accent/25 text-accent flex items-center justify-center shrink-0">
+          <i data-lucide="git-pull-request" class="w-6 h-6"></i>
         </div>
-        <div class="text-left text-xs sm:text-sm text-secondary">
-          Want to see more code & contributions? Check out my repositories on GitHub.
+        <div class="text-left text-sm text-secondary">
+          Want to see more code & open source contributions? Check out all my repositories on GitHub.
         </div>
-        <a href="{{ .Site.Params.github | default "https://github.com" }}" target="_blank" rel="noopener" class="btn-secondary text-xs py-2 px-3 whitespace-nowrap shrink-0">
+        <a href="{{ .Site.Params.github | default "https://github.com" }}" target="_blank" rel="noopener" class="btn-secondary text-xs sm:text-sm py-2.5 px-4 whitespace-nowrap shrink-0">
           <span>Visit GitHub</span>
-          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
         </a>
       </div>
     </div>

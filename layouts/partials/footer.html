@@ -1,12 +1,12 @@
-<footer class="footer py-12 border-t border-border/80 bg-base text-muted text-sm relative">
-  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<footer class="footer py-16 border-t border-border/80 bg-base text-muted text-sm relative">
+  <div class="container-custom">
     <div class="flex flex-col md:flex-row items-center justify-between gap-6">
       
       <!-- Left: Copyright & Author -->
-      <div class="flex flex-col sm:flex-row items-center gap-2 text-center sm:text-left">
-        <span class="font-bold text-white">{{ .Site.Params.author }}</span>
-        <span class="hidden sm:inline">&bull;</span>
-        <span>&copy; {{ now.Format "2006" }} All rights reserved.</span>
+      <div class="flex flex-col sm:flex-row items-center gap-3 text-center sm:text-left">
+        <span class="font-bold text-white text-base">{{ .Site.Params.author }}</span>
+        <span class="hidden sm:inline text-border">&bull;</span>
+        <span class="text-xs sm:text-sm">&copy; {{ now.Format "2006" }} All rights reserved.</span>
       </div>
 
       <!-- Center: Built with Hugo -->
@@ -14,14 +14,14 @@
         <span>Engineered with</span>
         <span class="text-rose-400">&hearts;</span>
         <span>using</span>
-        <a href="https://gohugo.io/" target="_blank" rel="noopener" class="text-accent hover:underline font-semibold">Hugo</a>
+        <a href="https://gohugo.io/" target="_blank" rel="noopener" class="text-accent hover:underline font-bold">Hugo</a>
       </div>
 
       <!-- Right: Back to top -->
       <div>
-        <a href="#top" aria-label="Back to Top" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-border bg-surface hover:bg-surface-hover text-xs font-mono text-muted hover:text-white transition-all">
+        <a href="#top" aria-label="Back to Top" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-surface hover:bg-surface-hover text-xs font-mono font-semibold text-muted hover:text-white transition-all shadow-sm">
           <span>Back to Top</span>
-          <i data-lucide="chevron-up" class="w-3.5 h-3.5"></i>
+          <i data-lucide="chevron-up" class="w-4 h-4"></i>
         </a>
       </div>
 
