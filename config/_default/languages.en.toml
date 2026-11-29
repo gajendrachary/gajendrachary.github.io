@@ -1,0 +1,27 @@
+disabled = false
+locale = "en"
+label = "English"
+weight = 1
+title = "Gajendra Chary"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  description = "Full Stack Software Engineer & Cloud Solutions Architect building scalable distributed systems and modern web applications."
+  copyright = "© { year } Gajendra Chary. All rights reserved."
+
+[params.author]
+  name = "Gajendra Chary"
+  email = "gajendrachary@example.com"
+  image = "img/avatar.svg"
+  imageQuality = 96
+  headline = "Full Stack Software Engineer & Cloud Solutions Architect"
+  bio = "Building high-performance, scalable web applications, distributed systems, and modern cloud architectures."
+  links = [
+    { github = "https://github.com/gajendrachary" },
+    { linkedin = "https://linkedin.com/in/gajendrachary" },
+    { x-twitter = "https://twitter.com/gajendrachary" },
+    { email = "mailto:gajendrachary@example.com" },
+  ]
