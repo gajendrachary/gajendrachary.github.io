@@ -1,0 +1,21 @@
+degrees:
+  - degree: "Bachelor of Technology (B.Tech) in Computer Science & Engineering"
+    institution: "Jawaharlal Nehru Technological University (JNTU)"
+    year: "2017 - 2021"
+    details: "Graduated with First Class with Distinction. Core coursework in Data Structures, Algorithms, Distributed Systems, Database Management, and Operating Systems."
+
+certifications:
+  - title: "AWS Certified Solutions Architect – Associate"
+    issuer: "Amazon Web Services (AWS)"
+    year: "2024"
+    credential_id: "AWS-SAA-839210"
+
+  - title: "Certified Kubernetes Administrator (CKA)"
+    issuer: "Cloud Native Computing Foundation (CNCF)"
+    year: "2023"
+    credential_id: "CKA-992014"
+
+  - title: "Meta Front-End Developer Professional Certificate"
+    issuer: "Coursera / Meta"
+    year: "2022"
+    credential_id: "META-FED-48192"

@@ -1,0 +1,89 @@
+<section id="about" class="py-20 border-t border-border/60 relative">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- Section Header -->
+    <div class="section-header mb-14 text-center max-w-2xl mx-auto">
+      <span class="section-tag">01 // Background</span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">About Me</h2>
+      <p class="text-muted mt-3 text-sm sm:text-base">A brief glimpse into who I am, what drives me, and how I turn complex problems into elegant software.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      
+      <!-- Narrative Left Column -->
+      <div class="lg:col-span-7 space-y-5 text-secondary text-base leading-relaxed">
+        <p>
+          Hello! I'm <strong class="text-white">{{ .Site.Params.author }}</strong>, a software developer with a strong foundation in building resilient web applications, cloud-native services, and interactive user interfaces.
+        </p>
+        <p>
+          My journey in technology began with a fascination for understanding how complex systems function behind the scenes. Over the years, that curiosity has evolved into building full-stack applications that serve real-world needs, scaling backends for high concurrency, and architecting secure cloud pipelines.
+        </p>
+        <p>
+          I thrive at the intersection of <strong class="text-accent">software engineering</strong> and <strong class="text-accent">system design</strong>. Whether building high-throughput APIs, designing clean responsive frontend experiences, or automating CI/CD workflows, I prioritize code quality, maintainability, and end-user satisfaction.
+        </p>
+        <p>
+          When I'm not writing code, you can find me exploring emerging open source tools, reading engineering blogs, mentoring fellow developers, or refining my personal projects.
+        </p>
+
+        <!-- Quick Facts Pill Grid -->
+        <div class="pt-4 grid grid-cols-2 sm:grid-cols-3 gap-3">
+          <div class="p-3 rounded-xl bg-surface border border-border">
+            <span class="text-[11px] text-muted block uppercase font-mono">Location</span>
+            <span class="text-xs font-semibold text-white">{{ .Site.Params.location | default "Hyderabad, India" }}</span>
+          </div>
+          <div class="p-3 rounded-xl bg-surface border border-border">
+            <span class="text-[11px] text-muted block uppercase font-mono">Focus</span>
+            <span class="text-xs font-semibold text-white">Full Stack & Cloud</span>
+          </div>
+          <div class="p-3 rounded-xl bg-surface border border-border">
+            <span class="text-[11px] text-muted block uppercase font-mono">Status</span>
+            <span class="text-xs font-semibold text-emerald-400">Available</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Highlights / Philosophy Right Column -->
+      <div class="lg:col-span-5 grid grid-cols-1 gap-4">
+        
+        <div class="card-feature p-5 rounded-2xl bg-surface border border-border hover:border-accent/50 transition-all">
+          <div class="flex items-center gap-3.5 mb-2.5">
+            <div class="w-10 h-10 rounded-xl bg-accent/10 border border-accent/30 text-accent flex items-center justify-center">
+              <i data-lucide="layers" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-base font-bold text-white">Scalable Architecture</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed">
+            Designing modular, decoupled, and maintainable systems that scale seamlessly with business growth.
+          </p>
+        </div>
+
+        <div class="card-feature p-5 rounded-2xl bg-surface border border-border hover:border-accent/50 transition-all">
+          <div class="flex items-center gap-3.5 mb-2.5">
+            <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 flex items-center justify-center">
+              <i data-lucide="zap" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-base font-bold text-white">Performance First</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed">
+            Optimized queries, lightweight frontend bundles, and low-latency API responses for maximum speed.
+          </p>
+        </div>
+
+        <div class="card-feature p-5 rounded-2xl bg-surface border border-border hover:border-accent/50 transition-all">
+          <div class="flex items-center gap-3.5 mb-2.5">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center">
+              <i data-lucide="git-branch" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-base font-bold text-white">DevOps & Cloud Native</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed">
+            Containerization, automated tests, infrastructure as code, and continuous deployment for confident shipping.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>

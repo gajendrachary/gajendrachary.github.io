@@ -1,0 +1,10 @@
+# Hugo output and temporary directories
+public/
+resources/_gen/
+.hugo_build.lock
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*~

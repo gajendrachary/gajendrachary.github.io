@@ -1,0 +1,57 @@
+{{ define "main" }}
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+  <div class="mb-8">
+    <a href="{{ .Site.BaseURL }}" class="inline-flex items-center gap-2 text-xs font-mono text-muted hover:text-accent transition-colors">
+      <i data-lucide="arrow-left" class="w-4 h-4"></i>
+      <span>Back to Home</span>
+    </a>
+  </div>
+
+  <article class="prose prose-invert max-w-none">
+    <div class="mb-8 pb-6 border-b border-border">
+      <div class="flex items-center gap-2 mb-3">
+        <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-accent/10 text-accent border border-accent/20 uppercase">
+          {{ .Params.category | default "Project" }}
+        </span>
+        {{ if .Date }}
+        <span class="text-xs text-muted font-mono">{{ .Date.Format "January 2006" }}</span>
+        {{ end }}
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl font-extrabold text-white mb-4">{{ .Title }}</h1>
+      {{ with .Params.summary }}
+      <p class="text-lg text-secondary">{{ . }}</p>
+      {{ end }}
+
+      <div class="flex flex-wrap items-center gap-4 mt-6">
+        {{ with .Params.live_url }}
+        <a href="{{ . }}" target="_blank" rel="noopener" class="btn-primary text-xs py-2 px-3.5">
+          <span>Live Demo</span>
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+        </a>
+        {{ end }}
+        {{ with .Params.repo_url }}
+        <a href="{{ . }}" target="_blank" rel="noopener" class="btn-secondary text-xs py-2 px-3.5">
+          <i data-lucide="github" class="w-3.5 h-3.5"></i>
+          <span>Source Code</span>
+        </a>
+        {{ end }}
+      </div>
+    </div>
+
+    <div class="content text-secondary leading-relaxed space-y-4">
+      {{ .Content }}
+    </div>
+
+    {{ if .Params.tags }}
+    <div class="mt-12 pt-6 border-t border-border flex flex-wrap gap-2">
+      {{ range .Params.tags }}
+      <span class="text-xs font-mono px-2.5 py-1 rounded bg-surface border border-border text-muted">
+        #{{ . }}
+      </span>
+      {{ end }}
+    </div>
+    {{ end }}
+  </article>
+</div>
+{{ end }}

@@ -1,0 +1,69 @@
+<header class="header sticky top-0 z-50 backdrop-blur-md transition-colors duration-300">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+      
+      <!-- Logo -->
+      <a href="{{ .Site.BaseURL }}" class="flex items-center gap-3 group">
+        <div class="logo-box flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-tr from-accent to-accent-light text-white font-bold text-lg shadow-lg shadow-accent/20 transition-transform duration-300 group-hover:scale-105">
+          GC
+        </div>
+        <div class="flex flex-col">
+          <span class="text-base font-bold tracking-tight text-white group-hover:text-accent transition-colors">
+            {{ .Site.Params.author }}
+          </span>
+          <span class="text-xs text-muted font-mono">portfolio</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-1 bg-surface-subtle/80 border border-border px-4 py-1.5 rounded-full backdrop-blur-lg">
+        {{ range .Site.Params.nav }}
+        <a href="{{ .url }}" class="nav-link px-3.5 py-1.5 text-sm font-medium text-muted hover:text-white rounded-full transition-all duration-200">
+          {{ .name }}
+        </a>
+        {{ end }}
+      </nav>
+
+      <!-- Right Actions: Theme Toggle & Resume & Mobile Menu -->
+      <div class="flex items-center gap-3">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" type="button" aria-label="Toggle Dark/Light Mode" class="p-2.5 rounded-xl border border-border bg-surface hover:bg-surface-hover text-muted hover:text-white transition-all duration-200">
+          <i data-lucide="sun" class="sun-icon w-4 h-4 hidden"></i>
+          <i data-lucide="moon" class="moon-icon w-4 h-4"></i>
+        </button>
+
+        <!-- Resume CTA -->
+        {{ with .Site.Params.resume_url }}
+        <a href="{{ . }}" target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-white bg-surface border border-accent/40 hover:border-accent hover:bg-accent/10 rounded-xl transition-all duration-200 shadow-sm">
+          <span>Resume</span>
+          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        </a>
+        {{ end }}
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Open Menu" class="md:hidden p-2.5 rounded-xl border border-border bg-surface text-muted hover:text-white">
+          <i data-lucide="menu" class="menu-open-icon w-5 h-5"></i>
+          <i data-lucide="x" class="menu-close-icon w-5 h-5 hidden"></i>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-menu" class="hidden md:hidden border-b border-border bg-surface/95 backdrop-blur-xl px-6 py-6 transition-all duration-300">
+    <div class="flex flex-col gap-3">
+      {{ range .Site.Params.nav }}
+      <a href="{{ .url }}" class="mobile-nav-link text-base font-medium text-muted hover:text-accent py-2 border-b border-border/40 transition-colors">
+        {{ .name }}
+      </a>
+      {{ end }}
+      {{ with .Site.Params.resume_url }}
+      <a href="{{ . }}" target="_blank" rel="noopener" class="mt-2 inline-flex items-center justify-center gap-2 px-4 py-3 text-sm font-semibold text-white bg-accent hover:bg-accent-light rounded-xl transition-all">
+        <span>Download Resume</span>
+        <i data-lucide="download" class="w-4 h-4"></i>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</header>
