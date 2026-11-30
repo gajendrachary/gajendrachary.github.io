@@ -41,7 +41,7 @@ fingerprintAlgorithm = "sha512"
   showScrollToTop = true
 
 [homepage]
-  layout = "landing"
+  layout = "background"
   showRecent = true
   showRecentItems = 6
   showMoreLink = true
