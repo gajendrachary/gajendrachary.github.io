@@ -7,12 +7,14 @@ tags: ["Rising Startup Award", "DevHorizon Technologies", "Startup Leadership"]
 showSummary: true
 ---
 
-Awarded the **Rising Startup Award** in recognition of entrepreneurial excellence and leadership as **Founder & Managing Director** of **DevHorizon Technologies Private Limited**.
+Honored to receive the **Rising Startup Award**! This recognition is a proud milestone in my entrepreneurial journey as the **Founder & Managing Director** of **DevHorizon Technologies Private Limited**.
 
 - **Award:** Rising Startup Award
 - **Company:** DevHorizon Technologies Private Limited
 - **Impact:** Delivering 50+ websites, 15+ mobile applications, and enterprise-grade SaaS platforms that help businesses automate operations and scale.
 
-{{< alert icon="image" >}}
-**Photo Placeholder:** Replace `feature.svg` inside `content/achievements/rising-startup-award/` with your award photo (`feature.jpg` or `feature.png`).
-{{< /alert >}}
+{{< gallery >}}
+  <img src="stage-1.jpg" class="grid-w50" alt="Rising Startup Award Stage Recognition" />
+  <img src="stage-2.jpg" class="grid-w50" alt="Rising Startup Award Presentation" />
+  <img src="award-photo.jpg" class="grid-w50" alt="Rising Startup Award Trophy" />
+{{< /gallery >}}

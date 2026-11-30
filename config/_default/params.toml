@@ -43,7 +43,7 @@ fingerprintAlgorithm = "sha512"
 [homepage]
   layout = "background"
   showRecent = true
-  showRecentItems = 4
+  showRecentItems = 6
   showMoreLink = true
   showMoreLinkDest = "/projects/"
   cardView = true

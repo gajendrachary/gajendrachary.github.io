@@ -7,11 +7,9 @@ tags: ["DevHorizon Technologies", "Sahasra Business Solutions", "Strategic Partn
 showSummary: true
 ---
 
-Established a **Strategic Technology Partnership** between **DevHorizon Technologies** and **Sahasra Business Solutions**.
+Delighted to establish a **Strategic Technology Partnership** between **DevHorizon Technologies Private Limited** and **Sahasra Business Solutions** — *Build Beyond Today*.
 
 - **Partnership:** DevHorizon Technologies × Sahasra Business Solutions
-- **Scope:** Joint delivery of brand presence, custom software, digital transformation, and web launches—including supporting the launch of **Olenna StudioX** ([www.olennastudiox.com](http://www.olennastudiox.com)).
+- **Scope:** Driving digital innovation, delivering smart technology solutions, and empowering business growth—including supporting the digital launch of **Olenna StudioX** ([www.olennastudiox.com](http://www.olennastudiox.com)).
 
-{{< alert icon="image" >}}
-**Photo Placeholder:** Replace `feature.svg` inside `content/achievements/strategic-technology-partnership/` with your partnership photo (`feature.jpg` or `feature.png`).
-{{< /alert >}}
+![DevHorizon Technologies Official Technology Partner of Sahasra Business Solutions](partner-banner.jpg "DevHorizon Technologies × Sahasra Business Solutions")
