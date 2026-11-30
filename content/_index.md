@@ -1,20 +1,17 @@
 ---
-title: "Gajendra Chary"
+title: "Hi, I'm Gajendra Chary 👋"
 description: "Founder & Managing Director — DevHorizon Technologies Private Limited"
+heroCaption: "Founder & Managing Director • DevHorizon Technologies"
+heroLead: "I build fast, secure, and revenue-oriented websites, scalable mobile applications, and enterprise-grade SaaS platforms—focused on clean architecture and measurable business growth."
+heroButtons:
+  - label: "Connect on LinkedIn"
+    url: "https://www.linkedin.com/in/gajendrachary/"
+  - label: "Selected Work"
+    url: "/projects/"
+    style: "outline"
 ---
 
-{{< lead >}}
-Bengaluru, Karnataka, India — Software entrepreneur and full-stack developer leading the end-to-end delivery of custom websites, scalable mobile applications, SaaS platforms, and ROI-focused digital solutions.
-{{< /lead >}}
-
-<div class="flex flex-wrap justify-center gap-4 my-8 not-prose">
-  {{< button href="/projects/" >}}Selected Work{{< /button >}}
-  {{< button href="/achievements/" >}}Achievements{{< /button >}}
-  {{< button href="/honours/" >}}Honours{{< /button >}}
-  {{< button href="/contact/" >}}Get in Touch{{< /button >}}
-</div>
-
-<div class="not-prose text-left my-12">
+<div class="not-prose text-left my-8">
   {{< list title="Achievements" where="Section" value="achievements" limit="3" cardView="true" >}}
 </div>
 

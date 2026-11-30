@@ -1,3 +1,11 @@
+/* Make floating header logo a crisp circular avatar */
+img.logo {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 9999px;
+  object-fit: cover;
+}
+
 /* Allow homepage prose content blocks (Achievements & Feature grids) to span full container width */
 section.prose.w-full {
   max-width: 100%;

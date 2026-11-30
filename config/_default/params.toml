@@ -30,7 +30,7 @@ smartTOCHideUnfocusedChildren = false
 fingerprintAlgorithm = "sha512"
 
 [header]
-  layout = "fixed-fill-blur"
+  layout = "floating"
   mobileMenuStyle = "dropdown"
 
 [footer]
@@ -41,7 +41,7 @@ fingerprintAlgorithm = "sha512"
   showScrollToTop = true
 
 [homepage]
-  layout = "background"
+  layout = "landing"
   showRecent = true
   showRecentItems = 6
   showMoreLink = true
