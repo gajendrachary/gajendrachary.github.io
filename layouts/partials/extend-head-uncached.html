@@ -1,0 +1,63 @@
+{{- if eq .Kind "404" -}}
+  <meta name="robots" content="noindex, nofollow">
+{{- else if or (eq .Kind "taxonomy") (eq .Kind "term") -}}
+  <meta name="robots" content="noindex, follow">
+{{- else if not .Params.robots -}}
+  <meta name="robots" content="index, follow">
+{{- end -}}
+{{- if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ .Permalink }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "{{ .Permalink }}#person",
+    "name": "Gajendra Chary",
+    "alternateName": ["gajendrachary", "Gajendra Chary DevHorizon"],
+    "description": {{ .Description }},
+    "url": {{ .Permalink }},
+    "image": "{{ "img/avatar.png" | absURL }}",
+    "jobTitle": "Founder & Managing Director",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "DevHorizon Technologies Private Limited",
+      "url": "http://www.devhorizontech.com"
+    },
+    "memberOf": {
+      "@type": "Organization",
+      "name": "NRI Forum Karnataka"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "Karnataka",
+      "addressCountry": "IN"
+    },
+    "telephone": "+91 86880 97373",
+    "award": [
+      "Alumni Excellence Award 2026 — Sri Eshwar College of Engineering",
+      "Rising Startup Award"
+    ],
+    "knowsAbout": [
+      "Full Stack Software Development",
+      "SaaS Architecture",
+      "React",
+      "Node.js",
+      "Java",
+      "React Native",
+      "Flutter",
+      "Docker",
+      "Kubernetes",
+      "Business Process Automation"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/gajendrachary/",
+      "https://github.com/gajendrachary",
+      "http://www.devhorizontech.com"
+    ]
+  }
+}
+</script>
+{{- end -}}

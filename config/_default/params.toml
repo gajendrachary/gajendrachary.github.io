@@ -20,6 +20,8 @@ disableTextInHeader = false
 
 defaultBackgroundImage = "images/site-background.svg"
 backgroundCanvas = true
+defaultSocialImage = "img/avatar.png"
+keywords = ["gajendrachary", "Gajendra Chary", "Gajendra Chary Bengaluru", "Gajendra Chary DevHorizon", "DevHorizon Technologies", "Full Stack Developer", "SaaS Architect", "NRI Forum Karnataka"]
 hotlinkFeatureImage = false
 thumbnailAspectRatio = "1.5"
 

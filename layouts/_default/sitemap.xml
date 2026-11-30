@@ -1,0 +1,42 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"UTF-8\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{{- $seen := slice -}}
+{{- range .Data.Pages -}}
+  {{- $isExcludedKind := or (eq .Kind "404") (in .Site.Params.sitemap.excludedKinds .Kind) -}}
+  {{- $isNoIndex := in (lower (.Params.robots | default "")) "noindex" -}}
+  {{- $isExternalOnly := and .Params.externalUrl (or (hasPrefix .Params.externalUrl "http://") (hasPrefix .Params.externalUrl "https://")) -}}
+  {{- if and (not .Sitemap.Disable) (not $isExcludedKind) (not $isNoIndex) (not $isExternalOnly) (not .Params.excludeFromSearch) (.Param "xml" | default true) -}}
+    {{- $loc := .Permalink -}}
+    {{- if .Params.externalUrl -}}
+      {{- $loc = printf "%s%s" .Site.BaseURL (strings.TrimPrefix "/" .Params.externalUrl) -}}
+    {{- end -}}
+    {{- if and $loc (not (in $seen $loc)) -}}
+      {{- $seen = $seen | append $loc -}}
+      {{- $priority := .Sitemap.Priority -}}
+      {{- $changefreq := .Sitemap.ChangeFreq -}}
+      {{- if .IsHome -}}
+        {{- $priority = 1.0 -}}
+        {{- $changefreq = "weekly" -}}
+      {{- else if .IsSection -}}
+        {{- $priority = 0.8 -}}
+        {{- $changefreq = "weekly" -}}
+      {{- else if .IsPage -}}
+        {{- $priority = 0.7 -}}
+        {{- $changefreq = "monthly" -}}
+      {{- end }}
+  <url>
+    <loc>{{ $loc }}</loc>
+    {{- if not .Lastmod.IsZero }}
+    <lastmod>{{ safeHTML (.Lastmod.Format "2006-01-02T15:04:05-07:00") }}</lastmod>
+    {{- end }}
+    {{- with $changefreq }}
+    <changefreq>{{ . }}</changefreq>
+    {{- end }}
+    {{- if ge $priority 0.0 }}
+    <priority>{{ printf "%.1f" $priority }}</priority>
+    {{- end }}
+  </url>
+    {{- end -}}
+  {{- end -}}
+{{- end }}
+</urlset>

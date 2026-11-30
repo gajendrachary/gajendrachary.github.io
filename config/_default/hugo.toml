@@ -6,6 +6,7 @@ baseURL = "https://gajendrachary.devhorizontech.com/"
 defaultContentLanguage = "en"
 
 enableRobotsTXT = true
+enableGitInfo = true
 summaryLength = 0
 
 buildDrafts = false
