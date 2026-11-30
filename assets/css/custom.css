@@ -1,0 +1,4 @@
+/* Allow homepage prose content blocks (Achievements & Feature grids) to span full container width */
+section.prose.w-full {
+  max-width: 100%;
+}

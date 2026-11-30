@@ -14,11 +14,9 @@ Bengaluru, Karnataka, India — Software entrepreneur and full-stack developer l
   {{< button href="/contact/" >}}Get in Touch{{< /button >}}
 </div>
 
-{{< stats >}}
-{{< stat value="50+" label="Websites Delivered" >}}High-performance, conversion-focused websites built for startups, SMEs, and growing brands.{{< /stat >}}
-{{< stat value="15+" label="Mobile Applications" >}}Cross-platform iOS, Android, React Native, Flutter, and PWA solutions.{{< /stat >}}
-{{< stat value="2026" label="Alumni Excellence Award" >}}Recognized by Sri Eshwar College of Engineering alongside the Rising Startup Award.{{< /stat >}}
-{{< /stats >}}
+<div class="not-prose text-left my-12">
+  {{< list title="Achievements" where="Section" value="achievements" limit="3" cardView="true" >}}
+</div>
 
 {{< feature-grid >}}
 {{< feature icon="code" title="Custom Software & SaaS" url="/about/" label="Explore Capabilities" >}}
