@@ -43,7 +43,7 @@ fingerprintAlgorithm = "sha512"
 [homepage]
   layout = "background"
   showRecent = true
-  showRecentItems = 6
+  showRecentItems = 4
   showMoreLink = true
   showMoreLinkDest = "/projects/"
   cardView = true
@@ -52,7 +52,7 @@ fingerprintAlgorithm = "sha512"
   disableHeroImageFilter = false
 
 [article]
-  showDate = true
+  showDate = false
   showViews = false
   showLikes = false
   showDateOnlyInArticle = false
@@ -69,7 +69,7 @@ fingerprintAlgorithm = "sha512"
   showHeadingAnchors = true
   showPagination = true
   invertPagination = false
-  showReadingTime = true
+  showReadingTime = false
   showReadingProgress = true
   showTableOfContents = true
   showRelatedContent = true
@@ -94,7 +94,7 @@ fingerprintAlgorithm = "sha512"
   showLikes = false
   showTableOfContents = false
   showCards = true
-  orderByWeight = false
+  orderByWeight = true
   groupByYear = false
   cardView = true
   cardViewScreenWidth = false

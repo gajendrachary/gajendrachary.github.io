@@ -1,35 +1,35 @@
 ---
 title: "Gajendra Chary"
-description: "Full Stack Software Engineer & Cloud Solutions Architect"
+description: "Founder & Managing Director — DevHorizon Technologies Private Limited"
 ---
 
 {{< lead >}}
-I build high-performance, scalable web applications, distributed systems, and modern cloud architectures.
+Bengaluru, Karnataka, India — Software entrepreneur and full-stack developer leading the end-to-end delivery of custom websites, scalable mobile applications, SaaS platforms, and ROI-focused digital solutions.
 {{< /lead >}}
 
 <div class="flex flex-wrap justify-center gap-4 my-8 not-prose">
-  {{< button href="/projects/" >}}Explore Projects{{< /button >}}
-  {{< button href="/resume.pdf" target="_blank" >}}Download Resume{{< /button >}}
+  {{< button href="/projects/" >}}Selected Work{{< /button >}}
+  {{< button href="http://www.devhorizontech.com" target="_blank" >}}DevHorizon Technologies{{< /button >}}
   {{< button href="/contact/" >}}Get in Touch{{< /button >}}
 </div>
 
 {{< stats >}}
-{{< stat value="5+" label="Years of Experience" >}}Architecting full-stack web apps and distributed backends.{{< /stat >}}
-{{< stat value="30+" label="Projects Delivered" >}}Production systems, APIs, and open-source tools.{{< /stat >}}
-{{< stat value="99.9%" label="Uptime & Reliability" >}}Resilient cloud-native deployments on AWS & Kubernetes.{{< /stat >}}
+{{< stat value="50+" label="Websites Delivered" >}}High-performance, conversion-focused websites built for startups, SMEs, and growing brands.{{< /stat >}}
+{{< stat value="15+" label="Mobile Applications" >}}Cross-platform iOS, Android, React Native, Flutter, and PWA solutions.{{< /stat >}}
+{{< stat value="2026" label="Alumni Excellence Award" >}}Recognized by Sri Eshwar College of Engineering alongside the Rising Startup Award.{{< /stat >}}
 {{< /stats >}}
 
 {{< feature-grid >}}
-{{< feature icon="code" title="Full Stack Engineering" url="/about/" label="View Tech Stack" >}}
-Crafting responsive interfaces with **React, Next.js, TypeScript**, and high-throughput backends with **Go, Node.js, and Python**.
+{{< feature icon="code" title="Custom Software & SaaS" url="/about/" label="Explore Capabilities" >}}
+Custom software development, SaaS platform architecture, multi-tenant systems, and business process automation.
 {{< /feature >}}
-{{< feature icon="cloud" title="Cloud & DevOps" url="/experience/" label="View Career Journey" >}}
-Designing Kubernetes clusters, Terraform IaC, CI/CD pipelines, and multi-cloud observability on **AWS & GCP**.
+{{< feature icon="globe" title="Web, Mobile & E-Commerce" url="/projects/" label="View Selected Work" >}}
+React, Node.js, Java, React Native, Flutter, Android development, and UI/UX-focused digital products.
 {{< /feature >}}
-{{< feature icon="docker" title="Distributed Systems" url="/projects/" label="Browse Projects" >}}
-Building asynchronous task engines, event-driven Kafka architectures, and low-latency Redis caching layers.
+{{< feature icon="cloud" title="Cloud, DevOps & APIs" url="/experience/" label="View Experience" >}}
+API integration, webhook services, Docker, CI/CD, Kubernetes, and cloud application management across SaaS, PaaS, CaaS, and TaaS.
 {{< /feature >}}
-{{< feature icon="graduation-cap" title="Certified Architect" url="/about/#certifications" label="Credentials" >}}
-**AWS Certified Solutions Architect** and **Certified Kubernetes Administrator (CKA)** committed to engineering excellence.
+{{< feature icon="star" title="DevHorizon Technologies" url="http://www.devhorizontech.com" label="Visit DevHorizon" >}}
+Building fast, secure, and revenue-oriented digital products that streamline operations and unlock measurable business growth.
 {{< /feature >}}
 {{< /feature-grid >}}

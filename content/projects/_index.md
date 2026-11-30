@@ -1,6 +1,6 @@
 ---
-title: "Projects & Inventions"
-description: "A curated showcase of distributed systems, cloud infrastructure, full-stack platforms, and open-source tools."
+title: "Selected Work"
+description: "Websites, SaaS platforms, custom software, automation tools, and mobile applications."
 ---
 
-A selection of recent applications, distributed systems, cloud operators, and open-source contributions I have engineered.
+Selected work, SaaS platforms, custom software, and digital delivery projects led by Gajendra Chary and DevHorizon Technologies.

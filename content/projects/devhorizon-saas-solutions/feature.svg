@@ -13,8 +13,8 @@
   <rect width="600" height="400" fill="url(#grid)"/>
   <circle cx="510" cy="80" r="110" fill="rgba(255,255,255,0.07)"/>
   <circle cx="90" cy="340" r="80" fill="rgba(255,255,255,0.05)"/>
-  <rect x="44" y="56" width="160" height="30" rx="15" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.25)"/>
-  <text x="124" y="76" fill="#ffffff" font-family="monospace" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1.5">BACKEND</text>
-  <text x="44" y="210" fill="#ffffff" font-family="sans-serif" font-size="34" font-weight="800">Distributed Task Engine</text>
-  <text x="44" y="252" fill="rgba(255,255,255,0.85)" font-family="monospace" font-size="17" font-weight="500">Go · Redis · 100k+ tasks/min</text>
+  <rect x="44" y="56" width="175" height="30" rx="15" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.25)"/>
+  <text x="131" y="76" fill="#ffffff" font-family="monospace" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1.5">SAAS PLATFORMS</text>
+  <text x="44" y="210" fill="#ffffff" font-family="sans-serif" font-size="38" font-weight="800">DevHorizon SaaS</text>
+  <text x="44" y="252" fill="rgba(255,255,255,0.85)" font-family="monospace" font-size="17" font-weight="500">Billing · Cloud Kitchen · Workflows</text>
 </svg>

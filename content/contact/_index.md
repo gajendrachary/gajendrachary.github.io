@@ -1,34 +1,34 @@
 ---
-title: "Get in Touch"
-description: "Have a project idea, question, or looking to hire? Let's connect."
+title: "Contact"
+description: "Let's build something impactful together."
 showHero: true
 heroStyle: "background"
 ---
 
 {{< lead >}}
-Available for full-time engineering roles, cloud architecture consulting, and impactful collaborations.
+I am interested in collaborating on custom software, SaaS products, web and mobile applications, automation systems, and technology-driven business growth initiatives.
 {{< /lead >}}
 
 {{< feature-grid >}}
 
-{{< feature icon="envelope" title="Email" url="mailto:gajendrachary@example.com" label="gajendrachary@example.com" >}}
-Direct email is the fastest way to reach me for project inquiries, consulting, or full-time opportunities.
-{{< /feature >}}
-
-{{< feature icon="linkedin" title="LinkedIn" url="https://linkedin.com/in/gajendrachary" label="Connect on LinkedIn" >}}
-Let's connect professionally and discuss software engineering, system architecture, and leadership.
+{{< feature icon="linkedin" title="LinkedIn" url="https://www.linkedin.com/in/gajendrachary/" label="linkedin.com/in/gajendrachary" >}}
+Connect with me on LinkedIn for partnerships, leadership, and software engineering opportunities.
 {{< /feature >}}
 
 {{< feature icon="github" title="GitHub" url="https://github.com/gajendrachary" label="github.com/gajendrachary" >}}
-Explore my open-source projects, CLI utilities, and distributed systems repositories.
+Explore my repositories and engineering work on GitHub.
 {{< /feature >}}
 
-{{< feature icon="file-lines" title="Resume / CV" url="/resume.pdf" label="Download PDF Resume" >}}
-View or download a complete summary of my engineering experience, skills, and certifications.
+{{< feature icon="globe" title="Company Website" url="http://www.devhorizontech.com" label="www.devhorizontech.com" >}}
+Learn more about DevHorizon Technologies Private Limited and our SaaS, web, and mobile solutions.
+{{< /feature >}}
+
+{{< feature icon="phone" title="Phone" url="tel:+918688097373" label="+91 86880 97373" >}}
+Reach out directly by phone for consultations, custom software projects, and business inquiries.
 {{< /feature >}}
 
 {{< /feature-grid >}}
 
 {{< alert icon="location-dot" >}}
-**Location:** Hyderabad, India — Open to remote, hybrid, and relocation opportunities worldwide.
+**Location:** Bengaluru, Karnataka, India — **Build Beyond Today.**
 {{< /alert >}}
