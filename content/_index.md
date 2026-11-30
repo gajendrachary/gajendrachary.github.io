@@ -9,7 +9,8 @@ Bengaluru, Karnataka, India — Software entrepreneur and full-stack developer l
 
 <div class="flex flex-wrap justify-center gap-4 my-8 not-prose">
   {{< button href="/projects/" >}}Selected Work{{< /button >}}
-  {{< button href="http://www.devhorizontech.com" target="_blank" >}}DevHorizon Technologies{{< /button >}}
+  {{< button href="/achievements/" >}}Achievements{{< /button >}}
+  {{< button href="/honours/" >}}Honours{{< /button >}}
   {{< button href="/contact/" >}}Get in Touch{{< /button >}}
 </div>
 
@@ -26,10 +27,10 @@ Custom software development, SaaS platform architecture, multi-tenant systems, a
 {{< feature icon="globe" title="Web, Mobile & E-Commerce" url="/projects/" label="View Selected Work" >}}
 React, Node.js, Java, React Native, Flutter, Android development, and UI/UX-focused digital products.
 {{< /feature >}}
-{{< feature icon="cloud" title="Cloud, DevOps & APIs" url="/experience/" label="View Experience" >}}
-API integration, webhook services, Docker, CI/CD, Kubernetes, and cloud application management across SaaS, PaaS, CaaS, and TaaS.
+{{< feature icon="graduation-cap" title="Achievements & Awards" url="/achievements/" label="View Achievements" >}}
+Alumni Excellence Award 2026, Rising Startup Award, and DevHorizon × Sahasra Strategic Technology Partnership.
 {{< /feature >}}
-{{< feature icon="star" title="DevHorizon Technologies" url="http://www.devhorizontech.com" label="Visit DevHorizon" >}}
-Building fast, secure, and revenue-oriented digital products that streamline operations and unlock measurable business growth.
+{{< feature icon="star" title="Honours & Board Roles" url="/honours/" label="View Honours" >}}
+Serving as **Board Director of NRI Forum Karnataka**, contributing leadership to diaspora and technology initiatives.
 {{< /feature >}}
 {{< /feature-grid >}}

@@ -36,10 +36,12 @@ The compiled site is generated in `public/`.
 │   └── markup.toml           # Markdown & syntax highlighting config
 ├── content/
 │   ├── _index.md             # Homepage lead, stats, and capability highlights
-│   ├── about/_index.md       # Bio, tech stack badges, education & certifications
+│   ├── about/_index.md       # Bio, tech stack badges, achievements overview
 │   ├── experience/_index.md  # Work history timeline
+│   ├── achievements/         # Featured achievement bundles (index.md + feature.svg)
+│   ├── honours/              # Featured honours bundles (index.md + feature.svg)
 │   ├── contact/_index.md     # Direct contact channels
-│   └── projects/             # Project page bundles (index.md + feature.svg)
+│   └── projects/             # Selected work page bundles (index.md + feature.svg)
 ├── assets/
 │   ├── img/avatar.svg        # Profile avatar
 │   └── images/site-background.svg
