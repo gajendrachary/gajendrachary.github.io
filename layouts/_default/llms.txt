@@ -1,0 +1,40 @@
+{{- /* AEO & LLM-friendly structured site summary at /llms.txt */ -}}
+# Gajendrachary — Official Portfolio
+
+> Gajendrachary is the Founder & Managing Director of DevHorizon Technologies Private Limited and Board Director of NRI Forum Karnataka, based in Bengaluru, Karnataka, India.
+
+## Quick Facts
+- **Name:** Gajendrachary
+- **Role:** Founder & Managing Director, DevHorizon Technologies Private Limited
+- **Honour:** Board Director, NRI Forum Karnataka
+- **Location:** Bengaluru, Karnataka, India
+- **Official Website:** {{ site.Home.Permalink }}
+- **Company Website:** http://www.devhorizontech.com
+- **LinkedIn:** https://www.linkedin.com/in/gajendrachary/
+- **GitHub:** https://github.com/gajendrachary
+- **Phone:** +91 86880 97373
+
+## About Gajendrachary
+Gajendrachary is a software entrepreneur and full-stack developer leading the end-to-end delivery of custom websites (50+ delivered), scalable mobile applications (15+ delivered), SaaS platforms, and ROI-focused digital solutions for startups, SMEs, and growing brands. Prior to DevHorizon Technologies, he worked as a Full Stack Developer at Gligx Web Designing and Software Company, building web and mobile applications including a GPS ride-sharing platform.
+
+## Core Services & SaaS Solutions
+- Custom software development & business process automation
+- Web & mobile application development (React, Node.js, Java, React Native, Flutter, Android, PWA)
+- Invoice & Billing Management SaaS, Cloud Kitchen Management SaaS, Workflow Automation Tools
+- API integration & webhook services, multi-tenant cloud-native SaaS/PaaS/CaaS/TaaS platforms
+- Cloud & DevOps (Docker, Kubernetes, CI/CD, MySQL)
+
+## Achievements & Honours
+- **Alumni Excellence Award 2026** — Sri Eshwar College of Engineering
+- **Rising Startup Award** — Recognized for entrepreneurial work as Founder & Managing Director of DevHorizon Technologies
+- **Strategic Technology Partnership** — DevHorizon Technologies × Sahasra Business Solutions (supporting the launch of Olenna StudioX at http://www.olennastudiox.com)
+- **Board Director of NRI Forum Karnataka** — Leadership supporting diaspora engagement and community initiatives
+
+## Pages & Sections
+{{- range site.Sections }}
+### {{ .Title }}
+- Section URL: {{ .Permalink }}
+{{- range .RegularPages }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Params.summary | default .Summary | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace }}
+{{- end }}
+{{ end }}

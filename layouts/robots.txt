@@ -1,11 +1,34 @@
 User-agent: *
 {{- if hugo.IsProduction | or (eq .Site.Params.env "production") }}
 Allow: /
+Allow: /llms.txt
 Disallow: /authors/
 Disallow: /series/
 Disallow: /page/
 Disallow: /404.html
 Disallow: /index.json
+
+# AI Search & Answer Engine Crawlers (AEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
 {{- else }}
 Disallow: /
 {{- end }}

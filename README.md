@@ -1,4 +1,4 @@
-# Gajendra Chary - Portfolio Website
+# Gajendrachary - Portfolio Website
 
 A modern personal portfolio built with **Hugo** (`v0.170.1`) and the official [**Blowfish**](https://blowfish.page/) theme, configured in dark mode with zero custom hack CSS.
 

@@ -2,7 +2,7 @@ disabled = false
 locale = "en"
 label = "English"
 weight = 1
-title = "Gajendra Chary"
+title = "Gajendrachary"
 
 [params]
   displayName = "EN"
@@ -10,11 +10,11 @@ title = "Gajendra Chary"
   rtl = false
   dateFormat = "2 January 2006"
   logo = "img/avatar.png"
-  description = "Founder & Managing Director — DevHorizon Technologies Private Limited. Software entrepreneur and full-stack developer based in Bengaluru, India."
-  copyright = "© { year } Gajendra Chary. Build Beyond Today."
+  description = "Gajendrachary — Founder & Managing Director of DevHorizon Technologies Private Limited. Software entrepreneur and full-stack developer based in Bengaluru, India."
+  copyright = "© { year } Gajendrachary. Build Beyond Today."
 
 [params.author]
-  name = "Gajendra Chary"
+  name = "Gajendrachary"
   image = "img/avatar.png"
   imageQuality = 96
   headline = "Founder & Managing Director — DevHorizon Technologies Private Limited"

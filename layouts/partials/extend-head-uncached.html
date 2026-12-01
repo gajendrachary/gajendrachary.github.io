@@ -3,61 +3,130 @@
 {{- else if or (eq .Kind "taxonomy") (eq .Kind "term") -}}
   <meta name="robots" content="noindex, follow">
 {{- else if not .Params.robots -}}
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 {{- end -}}
 {{- if .IsHome }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "url": {{ .Permalink }},
-  "mainEntity": {
-    "@type": "Person",
-    "@id": "{{ .Permalink }}#person",
-    "name": "Gajendra Chary",
-    "alternateName": ["gajendrachary", "Gajendra Chary DevHorizon"],
-    "description": {{ .Description }},
-    "url": {{ .Permalink }},
-    "image": "{{ "img/avatar.png" | absURL }}",
-    "jobTitle": "Founder & Managing Director",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "DevHorizon Technologies Private Limited",
-      "url": "http://www.devhorizontech.com"
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "{{ .Permalink }}#profilepage",
+      "url": {{ .Permalink }},
+      "name": "Gajendrachary | Founder & Managing Director - DevHorizon",
+      "mainEntity": {
+        "@id": "{{ .Permalink }}#person"
+      }
     },
-    "memberOf": {
-      "@type": "Organization",
-      "name": "NRI Forum Karnataka"
+    {
+      "@type": "Person",
+      "@id": "{{ .Permalink }}#person",
+      "name": "Gajendrachary",
+      "alternateName": ["gajendrachary", "Gajendra Chary", "Gajendrachary DevHorizon"],
+      "description": {{ .Description }},
+      "url": {{ .Permalink }},
+      "image": "{{ "img/avatar.png" | absURL }}",
+      "jobTitle": "Founder & Managing Director",
+      "worksFor": {
+        "@type": "Organization",
+        "@id": "http://www.devhorizontech.com/#organization",
+        "name": "DevHorizon Technologies Private Limited",
+        "url": "http://www.devhorizontech.com",
+        "description": "Web, mobile application, custom software, and enterprise-grade SaaS development company based in Bengaluru, India."
+      },
+      "memberOf": {
+        "@type": "Organization",
+        "name": "NRI Forum Karnataka",
+        "description": "Board Director supporting diaspora engagement, entrepreneurship, and community initiatives."
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Sri Eshwar College of Engineering"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "addressCountry": "IN"
+      },
+      "telephone": "+91 86880 97373",
+      "award": [
+        "Alumni Excellence Award 2026 — Sri Eshwar College of Engineering",
+        "Rising Startup Award"
+      ],
+      "knowsAbout": [
+        "Custom Software Development",
+        "SaaS Platform Architecture",
+        "Full Stack Web Development",
+        "Mobile Application Development",
+        "React",
+        "Node.js",
+        "Java",
+        "React Native",
+        "Flutter",
+        "Android Development",
+        "MySQL",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "API Integration & Webhooks",
+        "Business Process Automation",
+        "Prompt Engineering"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/gajendrachary/",
+        "https://github.com/gajendrachary",
+        "http://www.devhorizontech.com"
+      ]
     },
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Bengaluru",
-      "addressRegion": "Karnataka",
-      "addressCountry": "IN"
-    },
-    "telephone": "+91 86880 97373",
-    "award": [
-      "Alumni Excellence Award 2026 — Sri Eshwar College of Engineering",
-      "Rising Startup Award"
-    ],
-    "knowsAbout": [
-      "Full Stack Software Development",
-      "SaaS Architecture",
-      "React",
-      "Node.js",
-      "Java",
-      "React Native",
-      "Flutter",
-      "Docker",
-      "Kubernetes",
-      "Business Process Automation"
-    ],
-    "sameAs": [
-      "https://www.linkedin.com/in/gajendrachary/",
-      "https://github.com/gajendrachary",
-      "http://www.devhorizontech.com"
-    ]
-  }
+    {
+      "@type": "FAQPage",
+      "@id": "{{ .Permalink }}#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is Gajendrachary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gajendrachary is a software entrepreneur and full-stack developer based in Bengaluru, Karnataka, India. He is the Founder & Managing Director of DevHorizon Technologies Private Limited and serves as a Board Director of NRI Forum Karnataka."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does DevHorizon Technologies Private Limited do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Led by Gajendrachary in Bengaluru, DevHorizon Technologies Private Limited delivers custom software, high-performance websites (50+ delivered), scalable mobile applications (15+ delivered), and enterprise SaaS platforms including Invoice & Billing Management SaaS, Cloud Kitchen Management SaaS, Workflow Automation Tools, and API/Webhook Integration Services."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What awards and honours has Gajendrachary received?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gajendrachary received the Alumni Excellence Award 2026 from Sri Eshwar College of Engineering, the Rising Startup Award for his entrepreneurial leadership at DevHorizon Technologies, established a Strategic Technology Partnership between DevHorizon Technologies and Sahasra Business Solutions (launching Olenna StudioX), and serves as Board Director of NRI Forum Karnataka."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What technical stack does Gajendrachary specialize in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gajendrachary specializes in React, modern web development, responsive UI/UX, Node.js, Java, React Native, Flutter, Android development, MySQL, Docker, CI/CD, Kubernetes, SaaS/PaaS/CaaS/TaaS platforms, API development, test automation, data analysis, and prompt engineering."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I contact Gajendrachary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can contact Gajendrachary via LinkedIn (https://www.linkedin.com/in/gajendrachary/), GitHub (https://github.com/gajendrachary), DevHorizon Technologies (http://www.devhorizontech.com), or phone at +91 86880 97373 in Bengaluru, Karnataka, India."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
 {{- end -}}

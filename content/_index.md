@@ -1,6 +1,7 @@
 ---
-title: "Gajendra Chary"
-description: "Official portfolio of Gajendra Chary (gajendrachary) — Founder & Managing Director of DevHorizon Technologies Private Limited, full-stack developer, SaaS architect, and Board Director of NRI Forum Karnataka in Bengaluru, India."
+title: "Gajendrachary | Founder & Managing Director - DevHorizon"
+seoTitle: "Gajendrachary | Founder & Managing Director - DevHorizon"
+description: "Gajendrachary is the Founder & Managing Director of DevHorizon Technologies Private Limited and Board Director of NRI Forum Karnataka in Bengaluru, India. Software entrepreneur and full-stack developer building SaaS platforms, web & mobile apps, and automation solutions."
 ---
 
 {{< lead >}}
