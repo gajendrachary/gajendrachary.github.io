@@ -9,7 +9,6 @@ Bengaluru, Karnataka, India — Software entrepreneur and full-stack developer l
 {{< /lead >}}
 
 <div class="flex flex-wrap justify-center gap-4 my-8 not-prose">
-  {{< button href="/projects/" >}}Selected Work{{< /button >}}
   {{< button href="/achievements/" >}}Achievements{{< /button >}}
   {{< button href="/honours/" >}}Honours{{< /button >}}
   {{< button href="/contact/" >}}Get in Touch{{< /button >}}
