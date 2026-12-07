@@ -15,3 +15,5 @@ As a Board Director, it was a pleasure meeting with the **Deputy Chairman – NR
 - **Role:** Board Director
 - **Organization:** NRI Forum Karnataka
 - **Focus:** Community initiatives, diaspora engagement, entrepreneurship mentorship, and global collaboration.
+
+![Gajendrachary (Gajendra Chary), Board Director of NRI Forum Karnataka, meeting with the Deputy Chairman at Government of Karnataka office](feature.jpg "Gajendrachary — Board Director of NRI Forum Karnataka")

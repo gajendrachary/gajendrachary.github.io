@@ -21,11 +21,11 @@ It was an enriching experience connecting with fellow developers, learning from 
 ## Event Photos
 
 {{< gallery >}}
-  <img src="feature.jpg" class="grid-w50" alt="Selfie at Bangalore Java User Group meetup at DevOn" />
-  <img src="photo-2.jpg" class="grid-w50" alt="Beyond LLMs tech session at DevOn" />
-  <img src="photo-3.jpg" class="grid-w50" alt="Group selfie at DevOn Software Services" />
-  <img src="photo-4.jpg" class="grid-w50" alt="JAVAI FEST 2026 presentation at DevOn" />
-  <img src="photo-5.jpg" class="grid-w50" alt="Bangalore Java User Group group photo at DevOn" />
-  <img src="photo-6.jpg" class="grid-w50" alt="Live coding demo session at DevOn" />
-  <img src="photo-7.jpg" class="grid-w50" alt="Community meetup attendees outdoors at DevOn Bengaluru" />
+  <img src="feature.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) selfie at Bangalore Java User Group meetup at DevOn" />
+  <img src="photo-2.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) — Beyond LLMs tech session at DevOn" />
+  <img src="photo-3.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) group selfie at DevOn Software Services" />
+  <img src="photo-4.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) — JAVAI FEST 2026 presentation at DevOn" />
+  <img src="photo-5.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) — Bangalore Java User Group group photo at DevOn" />
+  <img src="photo-6.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) — Live coding demo session at DevOn" />
+  <img src="photo-7.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) — Community meetup attendees outdoors at DevOn Bengaluru" />
 {{< /gallery >}}

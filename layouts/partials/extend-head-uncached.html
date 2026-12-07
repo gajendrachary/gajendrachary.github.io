@@ -15,6 +15,12 @@
       "@id": "{{ .Permalink }}#profilepage",
       "url": {{ .Permalink }},
       "name": "Gajendrachary | Founder & Managing Director - DevHorizon",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "{{ "img/avatar.png" | absURL }}",
+        "contentUrl": "{{ "img/avatar.png" | absURL }}",
+        "caption": "Gajendrachary (Gajendra Chary) — Founder & Managing Director, DevHorizon Technologies"
+      },
       "mainEntity": {
         "@id": "{{ .Permalink }}#person"
       }
@@ -26,7 +32,12 @@
       "alternateName": ["gajendrachary", "Gajendra Chary", "Gajendrachary DevHorizon"],
       "description": {{ .Description }},
       "url": {{ .Permalink }},
-      "image": "{{ "img/avatar.png" | absURL }}",
+      "image": {
+        "@type": "ImageObject",
+        "url": "{{ "img/avatar.png" | absURL }}",
+        "contentUrl": "{{ "img/avatar.png" | absURL }}",
+        "caption": "Gajendrachary (Gajendra Chary)"
+      },
       "jobTitle": "Founder & Managing Director",
       "worksFor": {
         "@type": "Organization",
@@ -129,4 +140,33 @@
   ]
 }
 </script>
+{{- else if .IsPage }}
+  {{- $images := .Resources.ByType "image" -}}
+  {{- if gt (len $images) 0 }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Gajendrachary (Gajendra Chary) — {{ .Title }} Images",
+  "itemListElement": [
+    {{- range $idx, $img := $images }}
+      {{- if $idx }},{{ end }}
+    {
+      "@type": "ImageObject",
+      "position": {{ add $idx 1 }},
+      "url": {{ $img.Permalink }},
+      "contentUrl": {{ $img.Permalink }},
+      "name": "Gajendrachary (Gajendra Chary) — {{ $.Title }}",
+      "caption": "{{ $.Params.summary | default $.Description | default $.Title }} — Gajendrachary (Gajendra Chary)",
+      "creator": {
+        "@type": "Person",
+        "name": "Gajendrachary",
+        "alternateName": ["gajendrachary", "Gajendra Chary"]
+      }
+    }
+    {{- end }}
+  ]
+}
+</script>
+  {{- end -}}
 {{- end -}}

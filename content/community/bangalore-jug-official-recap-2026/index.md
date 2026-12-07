@@ -29,13 +29,13 @@ Highlighted from **Bangalore Java User Group**'s official recap of the **June 27
 ## Event Gallery
 
 {{< gallery >}}
-  <img src="feature.jpg" class="grid-w100" alt="Bangalore Java User Group and DevOn meetup group photo" />
-  <img src="photo-2.jpg" class="grid-w50" alt="Bangalore Java User Group speaker session" />
-  <img src="photo-3.jpg" class="grid-w50" alt="Tech talk at DevOn Software Bengaluru" />
-  <img src="photo-4.jpg" class="grid-w50" alt="Java and AI community presentation" />
-  <img src="photo-5.jpg" class="grid-w50" alt="Bangalore JUG meetup discussion" />
-  <img src="photo-6.jpg" class="grid-w50" alt="Speakers and organizers at BangaloreJUG meetup" />
-  <img src="photo-7.jpg" class="grid-w50" alt="Developer community networking at DevOn" />
-  <img src="photo-8.jpg" class="grid-w50" alt="Audience and Q&A at Bangalore Java User Group meetup" />
-  <img src="photo-9.jpg" class="grid-w50" alt="Community gathering at DevOn Software Bengaluru" />
+  <img src="feature.jpg" class="grid-w100" alt="Gajendrachary (Gajendra Chary) — Bangalore Java User Group and DevOn meetup group photo" />
+  <img src="photo-2.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) — Bangalore Java User Group speaker session" />
+  <img src="photo-3.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) — Tech talk at DevOn Software Bengaluru" />
+  <img src="photo-4.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) — Java and AI community presentation" />
+  <img src="photo-5.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) — Bangalore JUG meetup discussion" />
+  <img src="photo-6.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) — Speakers and organizers at BangaloreJUG meetup" />
+  <img src="photo-7.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) — Developer community networking at DevOn" />
+  <img src="photo-8.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) — Audience and Q&A at Bangalore Java User Group meetup" />
+  <img src="photo-9.jpg" class="grid-w50" alt="Gajendrachary (Gajendra Chary) — Community gathering at DevOn Software Bengaluru" />
 {{< /gallery >}}

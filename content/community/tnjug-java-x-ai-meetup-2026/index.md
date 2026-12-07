@@ -17,3 +17,5 @@ Highlighted from **Tamilnadu JUG**'s **November Java X AI Meetup 2026** in **Coi
 - **Highlights:** Speakers from Chennai and Bengaluru sharing insights across Java, AI, and modern software engineering alongside active community discussions.
 
 {{< button href="https://www.linkedin.com/feed/update/urn:li:activity:7533536726670159873/" target="_blank" >}}View Post on LinkedIn{{< /button >}}
+
+![Gajendrachary (Gajendra Chary) at Tamilnadu JUG November Java X AI Meetup 2026 in Coimbatore](feature.jpg "Gajendrachary — Tamilnadu JUG November Java X AI Meetup 2026")

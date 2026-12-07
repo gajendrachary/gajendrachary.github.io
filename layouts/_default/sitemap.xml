@@ -1,5 +1,6 @@
 {{ printf "<?xml version=\"1.0\" encoding=\"UTF-8\"?>" | safeHTML }}
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 {{- $seen := slice -}}
 {{- range .Data.Pages -}}
   {{- $isExcludedKind := or (eq .Kind "404") (in .Site.Params.sitemap.excludedKinds .Kind) -}}
@@ -34,6 +35,25 @@
     {{- end }}
     {{- if ge $priority 0.0 }}
     <priority>{{ printf "%.1f" $priority }}</priority>
+    {{- end }}
+    {{- if .IsHome }}
+      {{- with resources.Get "img/avatar.png" }}
+    <image:image>
+      <image:loc>{{ .Permalink }}</image:loc>
+      <image:title>Gajendrachary (Gajendra Chary) — Founder &amp; Managing Director, DevHorizon Technologies</image:title>
+      <image:caption>Official profile photo of Gajendrachary (Gajendra Chary), software entrepreneur and full-stack developer in Bengaluru, India.</image:caption>
+    </image:image>
+      {{- end }}
+    {{- else if .IsPage }}
+      {{- $pageTitle := .Title -}}
+      {{- $pageSummary := .Params.summary | default .Description | default .Title -}}
+      {{- range (.Resources.ByType "image") }}
+    <image:image>
+      <image:loc>{{ .Permalink }}</image:loc>
+      <image:title>Gajendrachary (Gajendra Chary) — {{ $pageTitle }}</image:title>
+      <image:caption>{{ $pageSummary }} — Gajendrachary (Gajendra Chary)</image:caption>
+    </image:image>
+      {{- end }}
     {{- end }}
   </url>
     {{- end -}}

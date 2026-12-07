@@ -12,4 +12,6 @@ Delighted to establish a **Strategic Technology Partnership** between **DevHoriz
 - **Partnership:** DevHorizon Technologies × Sahasra Business Solutions
 - **Scope:** Driving digital innovation, delivering smart technology solutions, and empowering business growth—including supporting the digital launch of **Olenna StudioX** ([www.olennastudiox.com](http://www.olennastudiox.com)).
 
-![DevHorizon Technologies Official Technology Partner of Sahasra Business Solutions](partner-banner.jpg "DevHorizon Technologies × Sahasra Business Solutions")
+![Gajendrachary (Gajendra Chary) DevHorizon Technologies Strategic Technology Partnership with Sahasra Business Solutions](feature.jpg "Gajendrachary — Strategic Technology Partnership")
+
+![Gajendrachary (Gajendra Chary) DevHorizon Technologies Official Technology Partner of Sahasra Business Solutions](partner-banner.jpg "DevHorizon Technologies × Sahasra Business Solutions")

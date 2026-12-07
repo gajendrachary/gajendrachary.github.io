@@ -13,4 +13,6 @@ Proud and honoured to receive the **Alumni Excellence Award 2026** at **Sri Eshw
 - **Institution:** Sri Eshwar College of Engineering
 - **Recognition:** Entrepreneurial leadership, software innovation, and industry impact as Founder & Managing Director of DevHorizon Technologies Private Limited.
 
-![Alumni Excellence Award 2026 Ceremony](ceremony.jpg "Alumni Excellence Award 2026 at Sri Eshwar College of Engineering")
+![Gajendrachary (Gajendra Chary) Alumni Excellence Award 2026 at Sri Eshwar College of Engineering](feature.jpg "Gajendrachary — Alumni Excellence Award 2026")
+
+![Gajendrachary (Gajendra Chary) receiving the Alumni Excellence Award 2026 Ceremony](ceremony.jpg "Gajendrachary — Alumni Excellence Award 2026 Ceremony")
