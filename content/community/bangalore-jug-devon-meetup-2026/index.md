@@ -4,7 +4,7 @@ weight: 20
 summary: "Attended the Bangalore Java User Group (BangaloreJUG) meetup hosted at DevOn Software Services—connecting with fellow developers and exploring advancements in the Java ecosystem."
 categories: ["Community & Events"]
 tags: ["Java", "JavaDeveloper", "BangaloreJUG", "DevOnSoftware", "TechMeetup", "DeveloperCommunity"]
-imagePositionFeature: "50% 35%"
+imagePositionFeature: "50% 25%"
 showSummary: true
 ---
 
@@ -21,11 +21,11 @@ It was an enriching experience connecting with fellow developers, learning from 
 ## Event Photos
 
 {{< gallery >}}
-  <img src="feature.jpg" class="grid-w50" alt="Bangalore Java User Group meetup at DevOn Software Services" />
-  <img src="photo-2.jpg" class="grid-w50" alt="Developer community networking at DevOn Software Services" />
-  <img src="photo-3.jpg" class="grid-w50" alt="BangaloreJUG tech session at DevOn" />
-  <img src="photo-4.jpg" class="grid-w50" alt="Java ecosystem meetup participants at DevOn" />
-  <img src="photo-5.jpg" class="grid-w50" alt="Bangalore Java User Group speakers and attendees" />
-  <img src="photo-6.jpg" class="grid-w50" alt="Tech meetup discussion at DevOn Software Services" />
-  <img src="photo-7.jpg" class="grid-w50" alt="Community group moment at DevOn Bengaluru" />
+  <img src="feature.jpg" class="grid-w50" alt="Selfie at Bangalore Java User Group meetup at DevOn" />
+  <img src="photo-2.jpg" class="grid-w50" alt="Beyond LLMs tech session at DevOn" />
+  <img src="photo-3.jpg" class="grid-w50" alt="Group selfie at DevOn Software Services" />
+  <img src="photo-4.jpg" class="grid-w50" alt="JAVAI FEST 2026 presentation at DevOn" />
+  <img src="photo-5.jpg" class="grid-w50" alt="Bangalore Java User Group group photo at DevOn" />
+  <img src="photo-6.jpg" class="grid-w50" alt="Live coding demo session at DevOn" />
+  <img src="photo-7.jpg" class="grid-w50" alt="Community meetup attendees outdoors at DevOn Bengaluru" />
 {{< /gallery >}}
