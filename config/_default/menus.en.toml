@@ -60,6 +60,11 @@
   weight = 40
 
 [[footer]]
+  name = "Community"
+  pageRef = "community"
+  weight = 45
+
+[[footer]]
   name = "Tags"
   pageRef = "tags"
   weight = 50

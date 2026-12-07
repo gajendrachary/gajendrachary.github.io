@@ -18,6 +18,10 @@ Bengaluru, Karnataka, India — Software entrepreneur and full-stack developer l
   {{< list title="Achievements" where="Section" value="achievements" limit="3" cardView="true" >}}
 </div>
 
+<div class="not-prose text-left my-12">
+  {{< list title="Community & Events" where="Section" value="community" limit="3" cardView="true" >}}
+</div>
+
 {{< feature-grid >}}
 {{< feature icon="code" title="Custom Software & SaaS" url="/about/" label="Explore Capabilities" >}}
 Custom software development, SaaS platform architecture, multi-tenant systems, and business process automation.
