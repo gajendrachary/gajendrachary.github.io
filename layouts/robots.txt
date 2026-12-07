@@ -8,6 +8,10 @@ Disallow: /page/
 Disallow: /404.html
 Disallow: /index.json
 
+# Search & Image Crawlers
+User-agent: Googlebot-Image
+Allow: /
+
 # AI Search & Answer Engine Crawlers (AEO)
 User-agent: GPTBot
 Allow: /
