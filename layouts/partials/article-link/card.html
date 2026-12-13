@@ -67,7 +67,7 @@
 
 
 <article
-  class="article-link--card group relative min-h-full min-w-full overflow-hidden rounded-lg border border-neutral-300/80 bg-white/85 dark:border-neutral-600/80 dark:bg-neutral-900/80">
+  class="article-link--card group relative flex flex-col min-h-full min-w-full overflow-hidden rounded-lg border border-neutral-300/80 bg-white/85 dark:border-neutral-600/80 dark:bg-neutral-900/80">
   {{ with $featuredURL }}
     <div
       class="flex-none relative overflow-hidden thumbnail_card"
@@ -87,7 +87,7 @@
       {{ partial "badge.html" (i18n "article.draft" | emojify) }}
     </span>
   {{ end }}
-  <div class="p-4">
+  <div class="p-5 flex-1 flex flex-col">
     <header>
       <a
         {{ with $page.Params.externalUrl }}
@@ -111,10 +111,9 @@
       {{ partial "article-meta/basic.html" . }}
     </div>
     {{ if .Params.showSummary | default (.Site.Params.list.showSummary | default false) }}
-      <div class="article-link__summary prose dark:prose-invert mt-1 line-clamp-5">
+      <div class="article-link__summary prose dark:prose-invert mt-2 line-clamp-5">
         {{ .Summary | plainify }}
       </div>
     {{ end }}
   </div>
-  <div class="px-6 pt-4 pb-2"></div>
 </article>

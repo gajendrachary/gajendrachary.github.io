@@ -30,3 +30,22 @@ header button:focus-visible {
 section.prose.w-full {
   max-width: 100%;
 }
+
+/* Light spacing & mobile overflow polish while preserving original visual design */
+html,
+body {
+  overflow-x: clip;
+}
+
+main,
+article,
+section,
+.prose {
+  min-width: 0;
+}
+
+/* Even vertical rhythm between homepage section headings */
+section.prose.w-full h2.mt-20 {
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+}

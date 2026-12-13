@@ -9,7 +9,7 @@ heroStyle: "background"
 I am interested in collaborating on custom software, SaaS products, web and mobile applications, automation systems, and technology-driven business growth initiatives.
 {{< /lead >}}
 
-{{< feature-grid >}}
+{{< feature-grid columns="2" >}}
 
 {{< feature icon="linkedin" title="LinkedIn" url="https://www.linkedin.com/in/gajendrachary/" label="linkedin.com/in/gajendrachary" >}}
 Connect with me on LinkedIn for partnerships, leadership, and software engineering opportunities.
